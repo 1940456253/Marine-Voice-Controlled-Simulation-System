@@ -1,0 +1,40 @@
+{
+  "ACTION": [
+    "stop",
+    "steer",
+    "steady",
+    "ease",
+    "stand by",
+    "midships",
+    "hard"
+  ],
+  "OBJECT": [
+    "engine",
+    "engines",
+    "thrust"
+  ],
+  "SPEED": [
+    "full",
+    "half",
+    "slow",
+    "dead slow"
+  ],
+  "DIRECTION": [
+    "ahead",
+    "astern",
+    "port",
+    "starboard"
+  ],
+  "VALUE": {
+    "type": "numeric",
+    "description": "Numeric command parameter; angle and heading are unified after number normalization."
+  },
+  "POSITION": [
+    "bow",
+    "stern"
+  ],
+  "LEVEL": [
+    "full",
+    "half"
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "Midships": {
+    "ACTION": "midships"
+  },
+
+  "Port 5": {
+    "DIRECTION": "port",
+    "VALUE": 5
+  },
+
+  "Port 10": {
+    "DIRECTION": "port",
+    "VALUE": 10
+  },
+
+  "Port 15": {
+    "DIRECTION": "port",
+    "VALUE": 15
+  },
+
+  "Port 20": {
+    "DIRECTION": "port",
+    "VALUE": 20
+  },
+
+  "Port 25": {
+    "DIRECTION": "port",
+    "VALUE": 25
+  },
+
+  "Hard-a-port": {
+    "ACTION": "hard",
+    "DIRECTION": "port"
+  },
+
+  "Starboard 5": {
+    "DIRECTION": "starboard",
+    "VALUE": 5
+  },
+
+  "Starboard 10": {
+    "DIRECTION": "starboard",
+    "VALUE": 10
+  },
+
+  "Starboard 15": {
+    "DIRECTION": "starboard",
+    "VALUE": 15
+  },
+
+  "Starboard 20": {
+    "DIRECTION": "starboard",
+    "VALUE": 20
+  },
+
+  "Starboard 25": {
+    "DIRECTION": "starboard",
+    "VALUE": 25
+  },
+
+  "Hard-a-starboard": {
+    "ACTION": "hard",
+    "DIRECTION": "starboard"
+  },
+
+  "Ease to 5": {
+    "ACTION": "ease",
+    "VALUE": 5
+  },
+
+  "Ease to 10": {
+    "ACTION": "ease",
+    "VALUE": 10
+  },
+
+  "Ease to 15": {
+    "ACTION": "ease",
+    "VALUE": 15
+  },
+
+  "Ease to 20": {
+    "ACTION": "ease",
+    "VALUE": 20
+  },
+
+  "Steady": {
+    "ACTION": "steady"
+  },
+
+  "Steady as she goes": {
+    "ACTION": "steady as she goes"
+  },
+
+  "Port, steer 182": {
+    "DIRECTION": "port",
+    "ACTION": "steer",
+    "VALUE": 182
+  },
+
+  "Starboard, steer 82": {
+    "DIRECTION": "starboard",
+    "ACTION": "steer",
+    "VALUE": 82
+  },
+
+  "Port, steer 305": {
+    "DIRECTION": "port",
+    "ACTION": "steer",
+    "VALUE": 305
+  },
+
+  "Full ahead": {
+    "SPEED": "full",
+    "DIRECTION": "ahead"
+  },
+
+  "Half ahead": {
+    "SPEED": "half",
+    "DIRECTION": "ahead"
+  },
+
+  "Slow ahead": {
+    "SPEED": "slow",
+    "DIRECTION": "ahead"
+  },
+
+  "Dead slow ahead": {
+    "SPEED": "dead slow",
+    "DIRECTION": "ahead"
+  },
+
+  "Stop engine(s)": {
+    "ACTION": "stop",
+    "OBJECT": "engine"
+  },
+
+  "Dead slow astern": {
+    "SPEED": "dead slow",
+    "DIRECTION": "astern"
+  },
+
+  "Slow astern": {
+    "SPEED": "slow",
+    "DIRECTION": "astern"
+  },
+
+  "Half astern": {
+    "SPEED": "half",
+    "DIRECTION": "astern"
+  },
+
+  "Full astern": {
+    "SPEED": "full",
+    "DIRECTION": "astern"
+  },
+
+  "Stand by engine": {
+    "ACTION": "stand by",
+    "OBJECT": "engine"
+  },
+
+  "Bow thrust full to port": {
+    "POSITION": "bow",
+    "OBJECT": "thrust",
+    "LEVEL": "full",
+    "DIRECTION": "port"
+  },
+
+  "Bow thrust half to port": {
+    "POSITION": "bow",
+    "OBJECT": "thrust",
+    "LEVEL": "half",
+    "DIRECTION": "port"
+  },
+
+  "Bow thrust full to starboard": {
+    "POSITION": "bow",
+    "OBJECT": "thrust",
+    "LEVEL": "full",
+    "DIRECTION": "starboard"
+  },
+
+  "Bow thrust half to starboard": {
+    "POSITION": "bow",
+    "OBJECT": "thrust",
+    "LEVEL": "half",
+    "DIRECTION": "starboard"
+  },
+
+  "Stern thrust full to port": {
+    "POSITION": "stern",
+    "OBJECT": "thrust",
+    "LEVEL": "full",
+    "DIRECTION": "port"
+  },
+
+  "Stern thrust half to port": {
+    "POSITION": "stern",
+    "OBJECT": "thrust",
+    "LEVEL": "half",
+    "DIRECTION": "port"
+  },
+
+  "Stern thrust full to starboard": {
+    "POSITION": "stern",
+    "OBJECT": "thrust",
+    "LEVEL": "full",
+    "DIRECTION": "starboard"
+  },
+
+  "Stern thrust half to starboard": {
+    "POSITION": "stern",
+    "OBJECT": "thrust",
+    "LEVEL": "half",
+    "DIRECTION": "starboard"
+  },
+
+  "Bow thrust stop": {
+    "POSITION": "bow",
+    "OBJECT": "thrust",
+    "ACTION": "stop"
+  },
+
+  "stern thrust stop": {
+    "POSITION": "stern",
+    "OBJECT": "thrust",
+    "ACTION": "stop"
+  }
+}
